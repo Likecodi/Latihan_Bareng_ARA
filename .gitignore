@@ -1,5 +1,6 @@
 data/
 kaggle.json
+hasil_gladi/
 *.zip
 .ipynb_checkpoints/
 __pycache__/
